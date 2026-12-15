@@ -14,6 +14,7 @@
 - [Dart](#dart)
 - [Dockerfile](#dockerfile)
 - [Go](#go)
+- [HLSL](#hlsl)
 - [HTML](#html)
 - [Java](#java)
 - [JavaScript](#javascript)
@@ -42,6 +43,7 @@
 
 ## C 
 
+- [DIMOSUS/gpu-unlock](https://github.com/DIMOSUS/gpu-unlock) - Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput
 - [azmawee/EmperorReborn](https://github.com/azmawee/EmperorReborn) - Play Emperor: Battle for Dune on Windows 10 and 11 with real 16:9 widescreen, fullscreen and working multiplayer. Free, open-source launcher and patcher for the Westwood Dune RTS.
 - [MakrSas/ios-topaz](https://github.com/MakrSas/ios-topaz) - iOS 16 userland + XNU on Redmi Note 12?
 - [flipperdevices/u-boot](https://github.com/flipperdevices/u-boot) - 
@@ -59,6 +61,10 @@
 
 ## C++ 
 
+- [vladislavrv/MatrixGame](https://github.com/vladislavrv/MatrixGame) - Space Rangers 2 Planetary Battles Engine
+- [pakompom/X3-reconstruction](https://github.com/pakompom/X3-reconstruction) - Unofficial C++20 reconstruction of the shared X3 engine with 64-bit and cross-platform support. X3: Terran Conflict, X3: Albion Prelude, X3: Farnham's Legacy
+- [DIMOSUS/render_backend](https://github.com/DIMOSUS/render_backend) - Standalone DX12/NVRHI render and shader backends
+- [DIMOSUS/x3model](https://github.com/DIMOSUS/x3model) - X3: Terran Conflict / Albion Prelude models and scenes to FBX and back: lossless round trip, two UV sets, scene animation with the engine's interpolation
 - [OpenD2K/opend2k](https://github.com/OpenD2K/opend2k) - Native open-source rebuild of Dune 2000 (1998) for macOS, Windows, Linux, Android and iOS — not OpenRA; needs your own game data
 - [Niko1221/Strata](https://github.com/Niko1221/Strata) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 - [dragonflydb/dragonfly](https://github.com/dragonflydb/dragonfly) - A modern replacement for Redis and Memcached
@@ -160,7 +166,7 @@
 - [vimusov/gigfun](https://github.com/vimusov/gigfun) - Utility that takes control over your nVidia video card coolers to keep it cool and steady.
 - [WangYihang/Platypus](https://github.com/WangYihang/Platypus) - :hammer: A modern, cross-platform machine manager
 - [usbarmory/go-boot](https://github.com/usbarmory/go-boot) - The bare metal Go UEFI boot manager
-- [jhalter/mobius](https://github.com/jhalter/mobius) - A Hotline server implemented in Golang for macOS, Linux, and Windows operating systems
+- [jhalter/mobius](https://github.com/jhalter/mobius) - A Hotline server for macOS, Linux, and Windows
 - [threefoldtech/zos](https://github.com/threefoldtech/zos) - Autonomous operating system
 - [linuxkit/linuxkit](https://github.com/linuxkit/linuxkit) - A toolkit for building secure, portable and lean operating systems for containers
 - [gen0cide/gscript](https://github.com/gen0cide/gscript) - framework to rapidly implement custom droppers for all three major operating systems
@@ -184,6 +190,10 @@
 - [openshift/origin](https://github.com/openshift/origin) - Conformance test suite for OpenShift
 - [gogs/gogs](https://github.com/gogs/gogs) - The painless way to host your own Git service
 
+## HLSL 
+
+- [DIMOSUS/x3-ai-modkit](https://github.com/DIMOSUS/x3-ai-modkit) - Knowledge and tools for AI agents modding X3 remake (x3rw): X3 Albion Prelude and Farnham's Legacy on a rewritten DX12 engine
+
 ## HTML 
 
 - [zKillboard/zKillboard](https://github.com/zKillboard/zKillboard) - zKillboard.com is the premier killboard for EVE Online. Track players, corporations, and alliances, analyze battle reports, and monitor PvP anywhere in New Eden.
@@ -200,6 +210,8 @@
 
 ## JavaScript 
 
+- [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) - 306 source-backed 3D prompts, interactive demos and GPT-6.3 Astra Persistent Mode blueprints for Blender and Three.js cinematics.
+- [MartinDelophy/awesome-gpt-6-astra](https://github.com/MartinDelophy/awesome-gpt-6-astra) - A curated collection of fun games built with GPT-6 Astra, with source code, demos, and prompts. | GPT-6 Astra 游戏精选
 - [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) - Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 lang
 - [exodus4d/pathfinder](https://github.com/exodus4d/pathfinder) - Mapping tool for EVE ONLINE
 - [frontier-reapers/starmap](https://github.com/frontier-reapers/starmap) - Starmap
@@ -287,6 +299,8 @@
 
 ## Python 
 
+- [DIMOSUS/x3kc](https://github.com/DIMOSUS/x3kc) - Decompiler/compiler and names for the KC scripts of X3: Terran Conflict / Albion Prelude, plus an MSCI script decoder and assembler
+- [DIMOSUS/RETools](https://github.com/DIMOSUS/RETools) - Ghidra for the command line and AI agents (CLI + MCP), plus .NET/XNA/MonoGame modding tools
 - [Immortal-Protocols/lastbook](https://github.com/Immortal-Protocols/lastbook) - Offline knowledge AI, maps and videos for survival and rebuilding
 - [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) - The only downloader you need. 下载器的集大成者。
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) - Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills befo
@@ -379,7 +393,7 @@
 ## TypeScript 
 
 - [Immortal-Protocols/software-factory](https://github.com/Immortal-Protocols/software-factory) - 
-- [e2e-inc/e2e](https://github.com/e2e-inc/e2e) - Next generation e2e testing framework for web and mobile apps.
+- [e2e-inc/e2e](https://github.com/e2e-inc/e2e) - e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.
 - [HuolalaTech/hadice](https://github.com/HuolalaTech/hadice) - Desktop debugging tool for HarmonyOS Next and Android developers. 为鸿蒙和安卓开发者准备的桌面端调试工具.
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [beekeeper-studio/beekeeper-studio](https://github.com/beekeeper-studio/beekeeper-studio) - Modern and easy to use database GUI & SQL client for MySQL, Postgres, SQLite, SQL Server, ClickHouse, and more. Linux, MacOS, and Windows.
