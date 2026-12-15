@@ -5,6 +5,7 @@
 
 ## Contents
 
+- [3d](#3d)
 - [agent-skills](#agent-skills)
 - [ai](#ai)
 - [ai-agents](#ai-agents)
@@ -124,6 +125,10 @@
 - [windows](#windows)
 - [xml](#xml)
 
+## 3d 
+
+- [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) - 306 source-backed 3D prompts, interactive demos and GPT-6.3 Astra Persistent Mode blueprints for Blender and Three.js cinematics.
+
 ## agent-skills 
 
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) - Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills befo
@@ -216,6 +221,7 @@
 
 ## awesome 
 
+- [MartinDelophy/awesome-gpt-6-astra](https://github.com/MartinDelophy/awesome-gpt-6-astra) - A curated collection of fun games built with GPT-6 Astra, with source code, demos, and prompts. | GPT-6 Astra 游戏精选
 - [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent) - Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.
 - [cedrickchee/awesome-wireguard](https://github.com/cedrickchee/awesome-wireguard) - A curated list of WireGuard tools, projects, and resources.
 - [tmrts/go-patterns](https://github.com/tmrts/go-patterns) - Curated list of Go design patterns, recipes and idioms
@@ -226,6 +232,7 @@
 
 ## awesome-list 
 
+- [MartinDelophy/awesome-gpt-6-astra](https://github.com/MartinDelophy/awesome-gpt-6-astra) - A curated collection of fun games built with GPT-6 Astra, with source code, demos, and prompts. | GPT-6 Astra 游戏精选
 - [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent) - Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.
 - [cedrickchee/awesome-wireguard](https://github.com/cedrickchee/awesome-wireguard) - A curated list of WireGuard tools, projects, and resources.
 - [avelino/awesome-go](https://github.com/avelino/awesome-go) - A curated list of awesome Go frameworks, libraries and software
@@ -748,7 +755,7 @@
 
 ## mobile 
 
-- [e2e-inc/e2e](https://github.com/e2e-inc/e2e) - Next generation e2e testing framework for web and mobile apps.
+- [e2e-inc/e2e](https://github.com/e2e-inc/e2e) - e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.
 
 ## mongodb 
 
@@ -822,6 +829,14 @@
 
 ## others 
 
+- [vladislavrv/MatrixGame](https://github.com/vladislavrv/MatrixGame) - Space Rangers 2 Planetary Battles Engine
+- [pakompom/X3-reconstruction](https://github.com/pakompom/X3-reconstruction) - Unofficial C++20 reconstruction of the shared X3 engine with 64-bit and cross-platform support. X3: Terran Conflict, X3: Albion Prelude, X3: Farnham's Legacy
+- [DIMOSUS/gpu-unlock](https://github.com/DIMOSUS/gpu-unlock) - Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput
+- [DIMOSUS/render_backend](https://github.com/DIMOSUS/render_backend) - Standalone DX12/NVRHI render and shader backends
+- [DIMOSUS/x3model](https://github.com/DIMOSUS/x3model) - X3: Terran Conflict / Albion Prelude models and scenes to FBX and back: lossless round trip, two UV sets, scene animation with the engine's interpolation
+- [DIMOSUS/x3kc](https://github.com/DIMOSUS/x3kc) - Decompiler/compiler and names for the KC scripts of X3: Terran Conflict / Albion Prelude, plus an MSCI script decoder and assembler
+- [DIMOSUS/RETools](https://github.com/DIMOSUS/RETools) - Ghidra for the command line and AI agents (CLI + MCP), plus .NET/XNA/MonoGame modding tools
+- [DIMOSUS/x3-ai-modkit](https://github.com/DIMOSUS/x3-ai-modkit) - Knowledge and tools for AI agents modding X3 remake (x3rw): X3 Albion Prelude and Farnham's Legacy on a rewritten DX12 engine
 - [yznts/databox](https://github.com/yznts/databox) - A set of command line database tools
 - [umasteeringgroup/UMA](https://github.com/umasteeringgroup/UMA) - Unity Multipurpose Avatar
 - [Immortal-Protocols/software-factory](https://github.com/Immortal-Protocols/software-factory) - 
@@ -894,7 +909,7 @@
 - [vimusov/gigfun](https://github.com/vimusov/gigfun) - Utility that takes control over your nVidia video card coolers to keep it cool and steady.
 - [WangYihang/Platypus](https://github.com/WangYihang/Platypus) - :hammer: A modern, cross-platform machine manager
 - [usbarmory/go-boot](https://github.com/usbarmory/go-boot) - The bare metal Go UEFI boot manager
-- [jhalter/mobius](https://github.com/jhalter/mobius) - A Hotline server implemented in Golang for macOS, Linux, and Windows operating systems
+- [jhalter/mobius](https://github.com/jhalter/mobius) - A Hotline server for macOS, Linux, and Windows
 - [unlocomqx/sveltekit-connector-go](https://github.com/unlocomqx/sveltekit-connector-go) - 
 - [AlexKaut/flipperzero-flipperphone-sim800l-v0.1](https://github.com/AlexKaut/flipperzero-flipperphone-sim800l-v0.1) - Diy sim800l GPIO module for FlipperZero. Easy build with "Iron Toner Transfer for PCB Making"
 - [vuejs/awesome-vue](https://github.com/vuejs/awesome-vue) - 🎉 A curated list of awesome things related to Vue.js
@@ -1111,7 +1126,7 @@
 
 ## testing 
 
-- [e2e-inc/e2e](https://github.com/e2e-inc/e2e) - Next generation e2e testing framework for web and mobile apps.
+- [e2e-inc/e2e](https://github.com/e2e-inc/e2e) - e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.
 
 ## typescript 
 
@@ -1146,7 +1161,7 @@
 
 ## web 
 
-- [e2e-inc/e2e](https://github.com/e2e-inc/e2e) - Next generation e2e testing framework for web and mobile apps.
+- [e2e-inc/e2e](https://github.com/e2e-inc/e2e) - e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.
 - [yudai/gotty](https://github.com/yudai/gotty) - Share your terminal as a web application
 - [go-gorm/gorm](https://github.com/go-gorm/gorm) - The fantastic ORM library for Golang, aims to be developer friendly
 - [danielgtaylor/huma](https://github.com/danielgtaylor/huma) - Huma REST/HTTP API Framework for Golang with OpenAPI 3.1
