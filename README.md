@@ -212,7 +212,7 @@
 
 - [BeatAPI/awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) - 306 source-backed 3D prompts, interactive demos and GPT-6.3 Astra Persistent Mode blueprints for Blender and Three.js cinematics.
 - [MartinDelophy/awesome-gpt-6-astra](https://github.com/MartinDelophy/awesome-gpt-6-astra) - A curated collection of fun games built with GPT-6 Astra, with source code, demos, and prompts. | GPT-6 Astra 游戏精选
-- [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) - Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 lang
+- [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) - Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and au
 - [exodus4d/pathfinder](https://github.com/exodus4d/pathfinder) - Mapping tool for EVE ONLINE
 - [frontier-reapers/starmap](https://github.com/frontier-reapers/starmap) - Starmap
 - [Makabeez/frontier-intel-cache](https://github.com/Makabeez/frontier-intel-cache) - On-chain proof. Off-chain payload. Verifiable intelligence reports for on-chain games — Sui Move + Walrus + Tatum RPC. Live at frontier.baserep.xyz.
@@ -266,7 +266,7 @@
 - [cedrickchee/awesome-wireguard](https://github.com/cedrickchee/awesome-wireguard) - A curated list of WireGuard tools, projects, and resources.
 - [CoderSJX/AI-Resources-Central](https://github.com/CoderSJX/AI-Resources-Central) - Bringing together outstanding artificial intelligence (AI) open source projects from around the world.
 - [mlabonne/llm-course](https://github.com/mlabonne/llm-course) - Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.
-- [flipperdevices/flipctl](https://github.com/flipperdevices/flipctl) - FlipCTL
+- [flipperdevices/flipctl-legacy](https://github.com/flipperdevices/flipctl-legacy) - FlipCTL
 - [mtdvio/every-programmer-should-know](https://github.com/mtdvio/every-programmer-should-know) - A collection of (mostly) technical things every software developer should know about
 - [user1342/Awesome-Android-Reverse-Engineering](https://github.com/user1342/Awesome-Android-Reverse-Engineering) - A curated list of awesome Android Reverse Engineering training, resources, and tools.
 - [evefrontier/builder-documentation](https://github.com/evefrontier/builder-documentation) - A documentation website for building third-party modifications on EVE Frontier.
