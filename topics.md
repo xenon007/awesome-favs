@@ -831,7 +831,6 @@
 
 - [vladislavrv/MatrixGame](https://github.com/vladislavrv/MatrixGame) - Space Rangers 2 Planetary Battles Engine
 - [pakompom/X3-reconstruction](https://github.com/pakompom/X3-reconstruction) - Unofficial C++20 reconstruction of the shared X3 engine with 64-bit and cross-platform support. X3: Terran Conflict, X3: Albion Prelude, X3: Farnham's Legacy
-- [DIMOSUS/gpu-unlock](https://github.com/DIMOSUS/gpu-unlock) - Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput
 - [DIMOSUS/render_backend](https://github.com/DIMOSUS/render_backend) - Standalone DX12/NVRHI render and shader backends
 - [DIMOSUS/x3model](https://github.com/DIMOSUS/x3model) - X3: Terran Conflict / Albion Prelude models and scenes to FBX and back: lossless round trip, two UV sets, scene animation with the engine's interpolation
 - [DIMOSUS/x3kc](https://github.com/DIMOSUS/x3kc) - Decompiler/compiler and names for the KC scripts of X3: Terran Conflict / Albion Prelude, plus an MSCI script decoder and assembler
