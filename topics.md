@@ -829,6 +829,7 @@
 
 ## others 
 
+- [Inginnng/EditHere](https://github.com/Inginnng/EditHere) - EditHere — 截图、写下意见、直接调整布局，把修改意图一次交给 AI。
 - [vladislavrv/MatrixGame](https://github.com/vladislavrv/MatrixGame) - Space Rangers 2 Planetary Battles Engine
 - [pakompom/X3-reconstruction](https://github.com/pakompom/X3-reconstruction) - Unofficial C++20 reconstruction of the shared X3 engine with 64-bit and cross-platform support. X3: Terran Conflict, X3: Albion Prelude, X3: Farnham's Legacy
 - [DIMOSUS/render_backend](https://github.com/DIMOSUS/render_backend) - Standalone DX12/NVRHI render and shader backends
