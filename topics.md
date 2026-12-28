@@ -281,6 +281,7 @@
 
 ## claude-code 
 
+- [Inginnng/EditHere](https://github.com/Inginnng/EditHere) - EditHere — 截图、写下意见、直接调整布局，把修改意图一次交给 AI。
 - [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) - Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and au
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) - Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills befo
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
@@ -831,7 +832,6 @@
 
 - [HuhDept/WinRust](https://github.com/HuhDept/WinRust) - Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.
 - [theNetworkChuck/frigate-nvr-guide](https://github.com/theNetworkChuck/frigate-nvr-guide) - Complete guide for building a local AI surveillance system with Frigate NVR. Includes Raspberry Pi + Hailo setup, desktop + Coral setup, progressive configs, and WiFi troubleshooting.
-- [Inginnng/EditHere](https://github.com/Inginnng/EditHere) - EditHere — 截图、写下意见、直接调整布局，把修改意图一次交给 AI。
 - [vladislavrv/MatrixGame](https://github.com/vladislavrv/MatrixGame) - Space Rangers 2 Planetary Battles Engine
 - [pakompom/X3-reconstruction](https://github.com/pakompom/X3-reconstruction) - Unofficial C++20 reconstruction of the shared X3 engine with 64-bit and cross-platform support. X3: Terran Conflict, X3: Albion Prelude, X3: Farnham's Legacy
 - [DIMOSUS/render_backend](https://github.com/DIMOSUS/render_backend) - Standalone DX12/NVRHI render and shader backends
