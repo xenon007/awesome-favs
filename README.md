@@ -84,7 +84,7 @@
 
 ## Cuda 
 
-- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.
+- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Textbook for Members of Technical staff in AI research.
 
 ## Dart 
 
@@ -301,6 +301,7 @@
 
 ## Python 
 
+- [tropoklad/tropoklad-os](https://github.com/tropoklad/tropoklad-os) - Arch Linux with a built-in assistant, Tropo, that repairs the system and installs software from plain-language requests. Takes a btrfs snapshot before it changes the system, so you can undo it with on
 - [DIMOSUS/x3kc](https://github.com/DIMOSUS/x3kc) - Decompiler/compiler and names for the KC scripts of X3: Terran Conflict / Albion Prelude, plus an MSCI script decoder and assembler
 - [DIMOSUS/RETools](https://github.com/DIMOSUS/RETools) - Ghidra for the command line and AI agents (CLI + MCP), plus .NET/XNA/MonoGame modding tools
 - [Immortal-Protocols/lastbook](https://github.com/Immortal-Protocols/lastbook) - Offline knowledge AI, maps and videos for survival and rebuilding
