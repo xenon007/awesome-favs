@@ -24,6 +24,7 @@
 - [Makefile](#makefile)
 - [Move](#move)
 - [Nunjucks](#nunjucks)
+- [OCaml](#ocaml)
 - [Others](#others)
 - [PHP](#php)
 - [PowerShell](#powershell)
@@ -261,6 +262,10 @@
 
 - [miside-game/miside](https://github.com/miside-game/miside) - MiSide: Step Into The Mysterious MiSide World
 
+## OCaml 
+
+- [bluddy/rails](https://github.com/bluddy/rails) - Remake of Railroad Tycoon in OCaml
+
 ## Others 
 
 - [theNetworkChuck/frigate-nvr-guide](https://github.com/theNetworkChuck/frigate-nvr-guide) - Complete guide for building a local AI surveillance system with Frigate NVR. Includes Raspberry Pi + Hailo setup, desktop + Coral setup, progressive configs, and WiFi troubleshooting.
@@ -395,6 +400,7 @@
 
 ## TypeScript 
 
+- [thangdevalone/svelcharts](https://github.com/thangdevalone/svelcharts) - Charts and maps for Svelte 3, 4 and 5 with the Recharts API. SVG, rendered on the server.
 - [Immortal-Protocols/software-factory](https://github.com/Immortal-Protocols/software-factory) - 
 - [e2e-inc/e2e](https://github.com/e2e-inc/e2e) - e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.
 - [HuolalaTech/hadice](https://github.com/HuolalaTech/hadice) - Desktop debugging tool for HarmonyOS Next and Android developers. 为鸿蒙和安卓开发者准备的桌面端调试工具.
