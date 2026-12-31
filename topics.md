@@ -361,6 +361,7 @@
 
 ## data-visualization 
 
+- [thangdevalone/svelcharts](https://github.com/thangdevalone/svelcharts) - Charts and maps for Svelte 3, 4 and 5 with the Recharts API. SVG, rendered on the server.
 - [netdata/netdata](https://github.com/netdata/netdata) - Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfi
 - [Scetrov/eve-frontier-glyph-explorer](https://github.com/Scetrov/eve-frontier-glyph-explorer) - Interactive explorer for the EVE Frontier Archive 9x9 glyph corpus
 - [grafana/grafana](https://github.com/grafana/grafana) - The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.
@@ -831,6 +832,7 @@
 
 ## others 
 
+- [bluddy/rails](https://github.com/bluddy/rails) - Remake of Railroad Tycoon in OCaml
 - [HuhDept/WinRust](https://github.com/HuhDept/WinRust) - Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.
 - [theNetworkChuck/frigate-nvr-guide](https://github.com/theNetworkChuck/frigate-nvr-guide) - Complete guide for building a local AI surveillance system with Frigate NVR. Includes Raspberry Pi + Hailo setup, desktop + Coral setup, progressive configs, and WiFi troubleshooting.
 - [vladislavrv/MatrixGame](https://github.com/vladislavrv/MatrixGame) - Space Rangers 2 Planetary Battles Engine
@@ -1134,6 +1136,7 @@
 
 ## typescript 
 
+- [thangdevalone/svelcharts](https://github.com/thangdevalone/svelcharts) - Charts and maps for Svelte 3, 4 and 5 with the Recharts API. SVG, rendered on the server.
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [HammoTime/eve-online-mcp](https://github.com/HammoTime/eve-online-mcp) - A secure, read-only MCP server that gives AI assistants comprehensive access to EVE Online’s ESI API, including authenticated character data and schema-aware tools.
 - [Kodaxadev/AgencyTerminal](https://github.com/Kodaxadev/AgencyTerminal) - Contribution tracking and reputation ledger for The Agency - EVE Frontier mercenary tribe. Discord bot + operator controls.
